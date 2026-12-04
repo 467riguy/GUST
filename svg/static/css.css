@@ -2007,11 +2007,13 @@
             100% { opacity: 1; }
         }
         .gust-icon-anim  { animation: gust-icon   0.7s  cubic-bezier(0.22,1,0.36,1) both; }
-        .gust-letter-G   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.10s both; }
-        .gust-letter-U   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.20s both; }
-        .gust-letter-S   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.30s both; }
-        .gust-letter-T   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.40s both; }
-        .gust-badge-anim { animation: gust-badge  0.5s  ease-out               0.90s both; }
+        .gust-letter-S   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.10s both; }
+        .gust-letter-K   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.20s both; }
+        .gust-letter-R   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.30s both; }
+        .gust-letter-Y   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.40s both; }
+        .gust-letter-P   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.50s both; }
+        .gust-letter-T   { animation: gust-letter 0.65s cubic-bezier(0.22,1,0.36,1) 0.60s both; }
+        .gust-badge-anim { animation: gust-badge  0.5s  ease-out               1.0s both; }
 
         .nt-brand i {
             font-size: 4.05rem;
