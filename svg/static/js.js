@@ -2209,7 +2209,7 @@
     const getBrandEls = () => {
       const icon = document.querySelector(".nt-brand .gust-icon-anim");
       const letters = document.querySelectorAll(
-        ".nt-brand .gust-letter-G, .nt-brand .gust-letter-U, .nt-brand .gust-letter-S, .nt-brand .gust-letter-T",
+        ".nt-brand .gust-letter-S, .nt-brand .gust-letter-K, .nt-brand .gust-letter-R, .nt-brand .gust-letter-Y,  .nt-brand .gust-letter-P,  .nt-brand .gust-letter-T",
       );
       const badge = document.querySelector(".nt-brand .gust-badge-anim");
       return [icon, ...letters, badge].filter(Boolean);
